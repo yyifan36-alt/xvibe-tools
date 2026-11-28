@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **132 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **133 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (132 Formats)
+## 🛡️ Supported Appliances (133 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -153,3 +153,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `197-asphalt-paving-sealcoating-dri` | **PaveSealROI Studio** | Asphalt & Sealcoat ROI | [https://xvibelabs.com/tools/197-asphalt-paving-sealcoating-dri/](https://xvibelabs.com/tools/197-asphalt-paving-sealcoating-dri/) |
 | `198-windshield-glass-replacement-a` | **GlassADASROI Studio** | Auto Glass & ADAS ROI | [https://xvibelabs.com/tools/198-windshield-glass-replacement-a/](https://xvibelabs.com/tools/198-windshield-glass-replacement-a/) |
 | `199-holiday-christmas-light-instal` | **Holiday Christmas Light Instal** | Holiday Light Lease ROI | [https://xvibelabs.com/tools/199-holiday-christmas-light-instal/](https://xvibelabs.com/tools/199-holiday-christmas-light-instal/) |
+| `200-chimney-sweep-creosote-rotary` | **Chimney Sweep Creosote Rotary** | Chimney Sweep & Liner ROI | [https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/](https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/) |
