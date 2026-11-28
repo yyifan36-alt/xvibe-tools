@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-199-holiday-christmas-light-instal
+  name: XVibe Local Holiday Christmas Light Instal
+  description: Zero-upload client-side sanitizer for Holiday Christmas Light Instal (https://xvibelabs.com/tools/199-holiday-christmas-light-instal/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=199-holiday-christmas-light-instal
+  language: system
+  types: [text]
 - id: xvibe-198-windshield-glass-replacement-a
   name: XVibe Local Windshield Glass Replacement A
   description: Zero-upload client-side sanitizer for Windshield Glass Replacement A (https://xvibelabs.com/tools/198-windshield-glass-replacement-a/)
