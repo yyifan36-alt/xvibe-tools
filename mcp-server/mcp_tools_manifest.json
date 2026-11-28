@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 132,
+  "tools_count": 133,
   "tools": [
+    {
+      "name": "sanitize_chimney_sweep_creosote_rotary",
+      "product_slug": "200-chimney-sweep-creosote-rotary",
+      "title": "Local Chimney Sweep Creosote Rotary (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Chimney Sweep Creosote Rotary payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/",
+      "free_workbench_url": "https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Chimney Sweep Creosote Rotary text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_holiday_christmas_light_instal",
       "product_slug": "199-holiday-christmas-light-instal",
