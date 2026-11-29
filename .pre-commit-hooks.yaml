@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-201-stump-grinding-cutter-wheel
+  name: XVibe Local Stump Grinding Cutter Wheel
+  description: Zero-upload client-side sanitizer for Stump Grinding Cutter Wheel (https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=201-stump-grinding-cutter-wheel
+  language: system
+  types: [text]
 - id: xvibe-200-chimney-sweep-creosote-rotary
   name: XVibe Local Chimney Sweep Creosote Rotary
   description: Zero-upload client-side sanitizer for Chimney Sweep Creosote Rotary (https://xvibelabs.com/tools/200-chimney-sweep-creosote-rotary/)
