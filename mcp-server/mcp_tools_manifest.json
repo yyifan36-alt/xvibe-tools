@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 133,
+  "tools_count": 134,
   "tools": [
+    {
+      "name": "sanitize_stump_grinding_cutter_wheel",
+      "product_slug": "201-stump-grinding-cutter-wheel",
+      "title": "Local Stump Grinding Cutter Wheel (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Stump Grinding Cutter Wheel payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/",
+      "free_workbench_url": "https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Stump Grinding Cutter Wheel text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_chimney_sweep_creosote_rotary",
       "product_slug": "200-chimney-sweep-creosote-rotary",
