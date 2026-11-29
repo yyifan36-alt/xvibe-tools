@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-202-laundromat-card-reader-washer
+  name: XVibe Local Laundromat Card Reader Washer
+  description: Zero-upload client-side sanitizer for Laundromat Card Reader Washer (https://xvibelabs.com/tools/202-laundromat-card-reader-washer/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=202-laundromat-card-reader-washer
+  language: system
+  types: [text]
 - id: xvibe-201-stump-grinding-cutter-wheel
   name: XVibe Local Stump Grinding Cutter Wheel
   description: Zero-upload client-side sanitizer for Stump Grinding Cutter Wheel (https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/)
