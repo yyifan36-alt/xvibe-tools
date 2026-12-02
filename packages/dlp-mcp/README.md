@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **136 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **137 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (136 Formats)
+## 🛡️ Supported Appliances (137 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -157,3 +157,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `201-stump-grinding-cutter-wheel` | **Stump Grinding Cutter Wheel** | Stump Grinding Wheel ROI | [https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/](https://xvibelabs.com/tools/201-stump-grinding-cutter-wheel/) |
 | `202-laundromat-card-reader-washer` | **Laundromat Card Reader Washer** | Laundromat Turns & WDF ROI | [https://xvibelabs.com/tools/202-laundromat-card-reader-washer/](https://xvibelabs.com/tools/202-laundromat-card-reader-washer/) |
 | `203-parking-lot-striping-thermopla` | **Parking Lot Striping Thermopla** | Parking Lot Striping ROI | [https://xvibelabs.com/tools/203-parking-lot-striping-thermopla/](https://xvibelabs.com/tools/203-parking-lot-striping-thermopla/) |
+| `204-power-generator-standby-home` | **Power Generator Standby Home** | Standby Generator ROI | [https://xvibelabs.com/tools/204-power-generator-standby-home/](https://xvibelabs.com/tools/204-power-generator-standby-home/) |
