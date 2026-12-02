@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 137,
+  "tools_count": 138,
   "tools": [
+    {
+      "name": "sanitize_water_damage_restoration_dehum",
+      "product_slug": "205-water-damage-restoration-dehum",
+      "title": "Local Water Damage Restoration Dehum (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Water Damage Restoration Dehum payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/205-water-damage-restoration-dehum/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/205-water-damage-restoration-dehum/",
+      "free_workbench_url": "https://xvibelabs.com/tools/205-water-damage-restoration-dehum/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/205-water-damage-restoration-dehum/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Water Damage Restoration Dehum text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_power_generator_standby_home",
       "product_slug": "204-power-generator-standby-home",
