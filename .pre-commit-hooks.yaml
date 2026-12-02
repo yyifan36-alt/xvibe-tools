@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-204-power-generator-standby-home
+  name: XVibe Local Power Generator Standby Home
+  description: Zero-upload client-side sanitizer for Power Generator Standby Home (https://xvibelabs.com/tools/204-power-generator-standby-home/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=204-power-generator-standby-home
+  language: system
+  types: [text]
 - id: xvibe-203-parking-lot-striping-thermopla
   name: XVibe Local Parking Lot Striping Thermopla
   description: Zero-upload client-side sanitizer for Parking Lot Striping Thermopla (https://xvibelabs.com/tools/203-parking-lot-striping-thermopla/)
