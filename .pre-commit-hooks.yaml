@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-209-appliance-repair-diagnostic-tr
+  name: XVibe Local Appliance Repair Diagnostic Tr
+  description: Zero-upload client-side sanitizer for Appliance Repair Diagnostic Tr (https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=209-appliance-repair-diagnostic-tr
+  language: system
+  types: [text]
 - id: xvibe-208-locksmith-automotive-transpond
   name: XVibe Local Locksmith Automotive Transpond
   description: Zero-upload client-side sanitizer for Locksmith Automotive Transpond (https://xvibelabs.com/tools/208-locksmith-automotive-transpond/)
