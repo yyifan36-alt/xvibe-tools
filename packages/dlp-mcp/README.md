@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **141 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **142 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (141 Formats)
+## 🛡️ Supported Appliances (142 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -162,3 +162,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `206-garage-door-torsion-spring` | **Garage Door Torsion Spring** | Garage Door Spring ROI | [https://xvibelabs.com/tools/206-garage-door-torsion-spring/](https://xvibelabs.com/tools/206-garage-door-torsion-spring/) |
 | `207-foundation-repair-helical-pier` | **Foundation Repair Helical Pier** | Foundation Pier & Crawl ROI | [https://xvibelabs.com/tools/207-foundation-repair-helical-pier/](https://xvibelabs.com/tools/207-foundation-repair-helical-pier/) |
 | `208-locksmith-automotive-transpond` | **Locksmith Automotive Transpond** | Auto Locksmith Fob ROI | [https://xvibelabs.com/tools/208-locksmith-automotive-transpond/](https://xvibelabs.com/tools/208-locksmith-automotive-transpond/) |
+| `209-appliance-repair-diagnostic-tr` | **Appliance Repair Diagnostic Tr** | Appliance Diagnostic ROI | [https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/](https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/) |
