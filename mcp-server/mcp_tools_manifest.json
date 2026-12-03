@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 140,
+  "tools_count": 141,
   "tools": [
+    {
+      "name": "sanitize_locksmith_automotive_transpond",
+      "product_slug": "208-locksmith-automotive-transpond",
+      "title": "Local Locksmith Automotive Transpond (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Locksmith Automotive Transpond payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/208-locksmith-automotive-transpond/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/208-locksmith-automotive-transpond/",
+      "free_workbench_url": "https://xvibelabs.com/tools/208-locksmith-automotive-transpond/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/208-locksmith-automotive-transpond/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Locksmith Automotive Transpond text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_foundation_repair_helical_pier",
       "product_slug": "207-foundation-repair-helical-pier",
