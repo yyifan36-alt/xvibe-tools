@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 141,
+  "tools_count": 142,
   "tools": [
+    {
+      "name": "sanitize_appliance_repair_diagnostic_tr",
+      "product_slug": "209-appliance-repair-diagnostic-tr",
+      "title": "Local Appliance Repair Diagnostic Tr (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Appliance Repair Diagnostic Tr payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/",
+      "free_workbench_url": "https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Appliance Repair Diagnostic Tr text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_locksmith_automotive_transpond",
       "product_slug": "208-locksmith-automotive-transpond",
