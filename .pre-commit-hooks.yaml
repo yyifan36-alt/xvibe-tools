@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-207-foundation-repair-helical-pier
+  name: XVibe Local Foundation Repair Helical Pier
+  description: Zero-upload client-side sanitizer for Foundation Repair Helical Pier (https://xvibelabs.com/tools/207-foundation-repair-helical-pier/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=207-foundation-repair-helical-pier
+  language: system
+  types: [text]
 - id: xvibe-206-garage-door-torsion-spring
   name: XVibe Local Garage Door Torsion Spring
   description: Zero-upload client-side sanitizer for Garage Door Torsion Spring (https://xvibelabs.com/tools/206-garage-door-torsion-spring/)
