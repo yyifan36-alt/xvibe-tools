@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-211-mobile-pet-grooming-hydrobath
+  name: XVibe Local Mobile Pet Grooming Hydrobath
+  description: Zero-upload client-side sanitizer for Mobile Pet Grooming Hydrobath (https://xvibelabs.com/tools/211-mobile-pet-grooming-hydrobath/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=211-mobile-pet-grooming-hydrobath
+  language: system
+  types: [text]
 - id: xvibe-210-sod-installation-pallet-kentuc
   name: XVibe Local Sod Installation Pallet Kentuc
   description: Zero-upload client-side sanitizer for Sod Installation Pallet Kentuc (https://xvibelabs.com/tools/210-sod-installation-pallet-kentuc/)
