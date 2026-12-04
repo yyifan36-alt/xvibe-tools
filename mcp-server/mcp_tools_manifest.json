@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 144,
+  "tools_count": 145,
   "tools": [
+    {
+      "name": "sanitize_concrete_mudjacking_polyuretha",
+      "product_slug": "212-concrete-mudjacking-polyuretha",
+      "title": "Local Concrete Mudjacking Polyuretha (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Concrete Mudjacking Polyuretha payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/212-concrete-mudjacking-polyuretha/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/212-concrete-mudjacking-polyuretha/",
+      "free_workbench_url": "https://xvibelabs.com/tools/212-concrete-mudjacking-polyuretha/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/212-concrete-mudjacking-polyuretha/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Concrete Mudjacking Polyuretha text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_mobile_pet_grooming_hydrobath",
       "product_slug": "211-mobile-pet-grooming-hydrobath",
