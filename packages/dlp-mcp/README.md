@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **143 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **144 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (143 Formats)
+## 🛡️ Supported Appliances (144 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -164,3 +164,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `208-locksmith-automotive-transpond` | **Locksmith Automotive Transpond** | Auto Locksmith Fob ROI | [https://xvibelabs.com/tools/208-locksmith-automotive-transpond/](https://xvibelabs.com/tools/208-locksmith-automotive-transpond/) |
 | `209-appliance-repair-diagnostic-tr` | **Appliance Repair Diagnostic Tr** | Appliance Diagnostic ROI | [https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/](https://xvibelabs.com/tools/209-appliance-repair-diagnostic-tr/) |
 | `210-sod-installation-pallet-kentuc` | **Sod Installation Pallet Kentuc** | Sod Installation Pallet ROI | [https://xvibelabs.com/tools/210-sod-installation-pallet-kentuc/](https://xvibelabs.com/tools/210-sod-installation-pallet-kentuc/) |
+| `211-mobile-pet-grooming-hydrobath` | **Mobile Pet Grooming Hydrobath** | Mobile Pet Grooming ROI | [https://xvibelabs.com/tools/211-mobile-pet-grooming-hydrobath/](https://xvibelabs.com/tools/211-mobile-pet-grooming-hydrobath/) |
