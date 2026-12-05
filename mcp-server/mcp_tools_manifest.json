@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 147,
+  "tools_count": 148,
   "tools": [
+    {
+      "name": "sanitize_hydrovac_excavation_potholing",
+      "product_slug": "215-hydrovac-excavation-potholing",
+      "title": "Local Hydrovac Excavation Potholing (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Hydrovac Excavation Potholing payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/215-hydrovac-excavation-potholing/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/215-hydrovac-excavation-potholing/",
+      "free_workbench_url": "https://xvibelabs.com/tools/215-hydrovac-excavation-potholing/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/215-hydrovac-excavation-potholing/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Hydrovac Excavation Potholing text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_pool_leak_detection_acoustic",
       "product_slug": "214-pool-leak-detection-acoustic",
