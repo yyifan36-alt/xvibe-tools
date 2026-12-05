@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 146,
+  "tools_count": 147,
   "tools": [
+    {
+      "name": "sanitize_pool_leak_detection_acoustic",
+      "product_slug": "214-pool-leak-detection-acoustic",
+      "title": "Local Pool Leak Detection Acoustic (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Pool Leak Detection Acoustic payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/214-pool-leak-detection-acoustic/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/214-pool-leak-detection-acoustic/",
+      "free_workbench_url": "https://xvibelabs.com/tools/214-pool-leak-detection-acoustic/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/214-pool-leak-detection-acoustic/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Pool Leak Detection Acoustic text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_drywall_taping_mudding_finishi",
       "product_slug": "213-drywall-taping-mudding-finishi",
