@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-217-fire-sprinkler-backflow-preven
+  name: XVibe Local Fire Sprinkler Backflow Preven
+  description: Zero-upload client-side sanitizer for Fire Sprinkler Backflow Preven (https://xvibelabs.com/tools/217-fire-sprinkler-backflow-preven/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=217-fire-sprinkler-backflow-preven
+  language: system
+  types: [text]
 - id: xvibe-216-boat-shrink-wrap-winterization
   name: XVibe Local Boat Shrink Wrap Winterization
   description: Zero-upload client-side sanitizer for Boat Shrink Wrap Winterization (https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/)
