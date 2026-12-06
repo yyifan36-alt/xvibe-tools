@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-218-elevator-hydraulic-jack-seal
+  name: XVibe Local Elevator Hydraulic Jack Seal
+  description: Zero-upload client-side sanitizer for Elevator Hydraulic Jack Seal (https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=218-elevator-hydraulic-jack-seal
+  language: system
+  types: [text]
 - id: xvibe-217-fire-sprinkler-backflow-preven
   name: XVibe Local Fire Sprinkler Backflow Preven
   description: Zero-upload client-side sanitizer for Fire Sprinkler Backflow Preven (https://xvibelabs.com/tools/217-fire-sprinkler-backflow-preven/)
