@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 150,
+  "tools_count": 151,
   "tools": [
+    {
+      "name": "sanitize_elevator_hydraulic_jack_seal",
+      "product_slug": "218-elevator-hydraulic-jack-seal",
+      "title": "Local Elevator Hydraulic Jack Seal (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Elevator Hydraulic Jack Seal payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/",
+      "free_workbench_url": "https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Elevator Hydraulic Jack Seal text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_fire_sprinkler_backflow_preven",
       "product_slug": "217-fire-sprinkler-backflow-preven",
