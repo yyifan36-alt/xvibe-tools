@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 148,
+  "tools_count": 149,
   "tools": [
+    {
+      "name": "sanitize_boat_shrink_wrap_winterization",
+      "product_slug": "216-boat-shrink-wrap-winterization",
+      "title": "Local Boat Shrink Wrap Winterization (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Boat Shrink Wrap Winterization payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/",
+      "free_workbench_url": "https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Boat Shrink Wrap Winterization text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_hydrovac_excavation_potholing",
       "product_slug": "215-hydrovac-excavation-potholing",
