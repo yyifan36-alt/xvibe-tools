@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **151 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **152 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (151 Formats)
+## 🛡️ Supported Appliances (152 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -172,3 +172,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `216-boat-shrink-wrap-winterization` | **Boat Shrink Wrap Winterization** | Boat Shrink Wrap & Winter ROI | [https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/](https://xvibelabs.com/tools/216-boat-shrink-wrap-winterization/) |
 | `217-fire-sprinkler-backflow-preven` | **Fire Sprinkler Backflow Preven** | Fire Sprinkler & Backflow ROI | [https://xvibelabs.com/tools/217-fire-sprinkler-backflow-preven/](https://xvibelabs.com/tools/217-fire-sprinkler-backflow-preven/) |
 | `218-elevator-hydraulic-jack-seal` | **Elevator Hydraulic Jack Seal** | Elevator Hydraulic & PM ROI | [https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/](https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/) |
+| `219-biohazard-trauma-crime-scene` | **BioTraumaROI Studio** | Biohazard Remediation | [https://xvibelabs.com/tools/219-biohazard-trauma-crime-scene/](https://xvibelabs.com/tools/219-biohazard-trauma-crime-scene/) |
