@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-219-biohazard-trauma-crime-scene
+  name: XVibe Local Biohazard Trauma Crime Scene
+  description: Zero-upload client-side sanitizer for Biohazard Trauma Crime Scene (https://xvibelabs.com/tools/219-biohazard-trauma-crime-scene/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=219-biohazard-trauma-crime-scene
+  language: system
+  types: [text]
 - id: xvibe-218-elevator-hydraulic-jack-seal
   name: XVibe Local Elevator Hydraulic Jack Seal
   description: Zero-upload client-side sanitizer for Elevator Hydraulic Jack Seal (https://xvibelabs.com/tools/218-elevator-hydraulic-jack-seal/)
