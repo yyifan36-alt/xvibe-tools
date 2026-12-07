@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 152,
+  "tools_count": 153,
   "tools": [
+    {
+      "name": "sanitize_hardwood_floor_drum_sanding",
+      "product_slug": "220-hardwood-floor-drum-sanding",
+      "title": "Local Hardwood Floor Drum Sanding (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Hardwood Floor Drum Sanding payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/",
+      "free_workbench_url": "https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Hardwood Floor Drum Sanding text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_biohazard_trauma_crime_scene",
       "product_slug": "219-biohazard-trauma-crime-scene",
