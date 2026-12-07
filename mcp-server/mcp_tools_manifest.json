@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 153,
+  "tools_count": 154,
   "tools": [
+    {
+      "name": "sanitize_ice_dam_low_pressure",
+      "product_slug": "221-ice-dam-low-pressure",
+      "title": "Local Ice Dam Low Pressure (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Ice Dam Low Pressure payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/221-ice-dam-low-pressure/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/221-ice-dam-low-pressure/",
+      "free_workbench_url": "https://xvibelabs.com/tools/221-ice-dam-low-pressure/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/221-ice-dam-low-pressure/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Ice Dam Low Pressure text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_hardwood_floor_drum_sanding",
       "product_slug": "220-hardwood-floor-drum-sanding",
