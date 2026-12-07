@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-221-ice-dam-low-pressure
+  name: XVibe Local Ice Dam Low Pressure
+  description: Zero-upload client-side sanitizer for Ice Dam Low Pressure (https://xvibelabs.com/tools/221-ice-dam-low-pressure/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=221-ice-dam-low-pressure
+  language: system
+  types: [text]
 - id: xvibe-220-hardwood-floor-drum-sanding
   name: XVibe Local Hardwood Floor Drum Sanding
   description: Zero-upload client-side sanitizer for Hardwood Floor Drum Sanding (https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/)
