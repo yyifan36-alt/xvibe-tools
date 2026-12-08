@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-224-commercial-refrigeration-walk
+  name: XVibe Local Commercial Refrigeration Walk
+  description: Zero-upload client-side sanitizer for Commercial Refrigeration Walk (https://xvibelabs.com/tools/224-commercial-refrigeration-walk/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=224-commercial-refrigeration-walk
+  language: system
+  types: [text]
 - id: xvibe-223-commercial-kitchen-hood-cleani
   name: XVibe Local Commercial Kitchen Hood Cleani
   description: Zero-upload client-side sanitizer for Commercial Kitchen Hood Cleani (https://xvibelabs.com/tools/223-commercial-kitchen-hood-cleani/)
