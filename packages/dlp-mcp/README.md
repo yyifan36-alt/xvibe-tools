@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **156 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **157 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (156 Formats)
+## 🛡️ Supported Appliances (157 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -177,3 +177,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `221-ice-dam-low-pressure` | **SteamDamROI Studio** | Ice Dam Removal | [https://xvibelabs.com/tools/221-ice-dam-low-pressure/](https://xvibelabs.com/tools/221-ice-dam-low-pressure/) |
 | `222-artificial-turf-pet-odor` | **TurfInfillROI Studio** | Turf Pet Odor | [https://xvibelabs.com/tools/222-artificial-turf-pet-odor/](https://xvibelabs.com/tools/222-artificial-turf-pet-odor/) |
 | `223-commercial-kitchen-hood-cleani` | **NFPA96HoodROI Studio** | Kitchen Hood Cleaning | [https://xvibelabs.com/tools/223-commercial-kitchen-hood-cleani/](https://xvibelabs.com/tools/223-commercial-kitchen-hood-cleani/) |
+| `224-commercial-refrigeration-walk` | **ColdRackROI Studio** | Walk-In Refrigeration | [https://xvibelabs.com/tools/224-commercial-refrigeration-walk/](https://xvibelabs.com/tools/224-commercial-refrigeration-walk/) |
