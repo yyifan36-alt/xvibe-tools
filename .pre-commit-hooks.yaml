@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-222-artificial-turf-pet-odor
+  name: XVibe Local Artificial Turf Pet Odor
+  description: Zero-upload client-side sanitizer for Artificial Turf Pet Odor (https://xvibelabs.com/tools/222-artificial-turf-pet-odor/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=222-artificial-turf-pet-odor
+  language: system
+  types: [text]
 - id: xvibe-221-ice-dam-low-pressure
   name: XVibe Local Ice Dam Low Pressure
   description: Zero-upload client-side sanitizer for Ice Dam Low Pressure (https://xvibelabs.com/tools/221-ice-dam-low-pressure/)
