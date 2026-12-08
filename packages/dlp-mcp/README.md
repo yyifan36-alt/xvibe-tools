@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **154 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **155 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (154 Formats)
+## 🛡️ Supported Appliances (155 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -175,3 +175,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `219-biohazard-trauma-crime-scene` | **BioTraumaROI Studio** | Biohazard Remediation | [https://xvibelabs.com/tools/219-biohazard-trauma-crime-scene/](https://xvibelabs.com/tools/219-biohazard-trauma-crime-scene/) |
 | `220-hardwood-floor-drum-sanding` | **SandCoatROI Studio** | Hardwood Refinishing | [https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/](https://xvibelabs.com/tools/220-hardwood-floor-drum-sanding/) |
 | `221-ice-dam-low-pressure` | **SteamDamROI Studio** | Ice Dam Removal | [https://xvibelabs.com/tools/221-ice-dam-low-pressure/](https://xvibelabs.com/tools/221-ice-dam-low-pressure/) |
+| `222-artificial-turf-pet-odor` | **TurfInfillROI Studio** | Turf Pet Odor | [https://xvibelabs.com/tools/222-artificial-turf-pet-odor/](https://xvibelabs.com/tools/222-artificial-turf-pet-odor/) |
