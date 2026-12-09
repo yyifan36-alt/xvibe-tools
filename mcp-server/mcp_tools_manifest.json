@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 157,
+  "tools_count": 158,
   "tools": [
+    {
+      "name": "sanitize_solar_panel_pigeon_critter",
+      "product_slug": "225-solar-panel-pigeon-critter",
+      "title": "Local Solar Panel Pigeon Critter (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Solar Panel Pigeon Critter payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/",
+      "free_workbench_url": "https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Solar Panel Pigeon Critter text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_commercial_refrigeration_walk",
       "product_slug": "224-commercial-refrigeration-walk",
