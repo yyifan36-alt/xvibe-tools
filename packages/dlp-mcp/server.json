@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.yyifan36-alt/dlp-mcp",
-  "description": "Local Pre-LLM Zero-Trust DLP Firewall & AST Pseudo-Anonymizer (159 formats, 0 cloud egress).",
-  "version": "1.159.0",
+  "description": "Local Pre-LLM Zero-Trust DLP Firewall & AST Pseudo-Anonymizer (160 formats, 0 cloud egress).",
+  "version": "1.160.0",
   "repository": {
     "url": "https://github.com/yyifan36-alt/xvibe-tools",
     "source": "github"
@@ -11,7 +11,7 @@
     {
       "registryType": "npm",
       "identifier": "@xvibe/dlp-mcp",
-      "version": "1.159.0",
+      "version": "1.160.0",
       "transport": {
         "type": "stdio"
       }
