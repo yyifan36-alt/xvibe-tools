@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-230-chain-link-fence-galvanized
+  name: XVibe Local Chain Link Fence Galvanized
+  description: Zero-upload client-side sanitizer for Chain Link Fence Galvanized (https://xvibelabs.com/tools/230-chain-link-fence-galvanized/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=230-chain-link-fence-galvanized
+  language: system
+  types: [text]
 - id: xvibe-229-acoustical-drop-ceiling-grid
   name: XVibe Local Acoustical Drop Ceiling Grid
   description: Zero-upload client-side sanitizer for Acoustical Drop Ceiling Grid (https://xvibelabs.com/tools/229-acoustical-drop-ceiling-grid/)
