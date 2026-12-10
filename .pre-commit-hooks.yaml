@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-228-industrial-sandblasting-abrasi
+  name: XVibe Local Industrial Sandblasting Abrasi
+  description: Zero-upload client-side sanitizer for Industrial Sandblasting Abrasi (https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=228-industrial-sandblasting-abrasi
+  language: system
+  types: [text]
 - id: xvibe-227-terrazzo-marble-diamond-honing
   name: XVibe Local Terrazzo Marble Diamond Honing
   description: Zero-upload client-side sanitizer for Terrazzo Marble Diamond Honing (https://xvibelabs.com/tools/227-terrazzo-marble-diamond-honing/)
