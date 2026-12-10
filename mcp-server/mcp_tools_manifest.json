@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 160,
+  "tools_count": 161,
   "tools": [
+    {
+      "name": "sanitize_industrial_sandblasting_abrasi",
+      "product_slug": "228-industrial-sandblasting-abrasi",
+      "title": "Local Industrial Sandblasting Abrasi (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Industrial Sandblasting Abrasi payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/",
+      "free_workbench_url": "https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Industrial Sandblasting Abrasi text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_terrazzo_marble_diamond_honing",
       "product_slug": "227-terrazzo-marble-diamond-honing",
