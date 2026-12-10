@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **160 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **161 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (160 Formats)
+## 🛡️ Supported Appliances (161 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -181,3 +181,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `225-solar-panel-pigeon-critter` | **SolarGuardROI Studio** | Solar Critter Guard | [https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/](https://xvibelabs.com/tools/225-solar-panel-pigeon-critter/) |
 | `226-mobile-rig-welding-structural` | **RigWeldROI Studio** | Mobile Rig Welding | [https://xvibelabs.com/tools/226-mobile-rig-welding-structural/](https://xvibelabs.com/tools/226-mobile-rig-welding-structural/) |
 | `227-terrazzo-marble-diamond-honing` | **TerrazzoHoneROI Studio** | Terrazzo Honing | [https://xvibelabs.com/tools/227-terrazzo-marble-diamond-honing/](https://xvibelabs.com/tools/227-terrazzo-marble-diamond-honing/) |
+| `228-industrial-sandblasting-abrasi` | **BlastPotROI Studio** | Industrial Blasting | [https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/](https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/) |
