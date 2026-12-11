@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 165,
+  "tools_count": 166,
   "tools": [
+    {
+      "name": "sanitize_low_voltage_landscape_lighting",
+      "product_slug": "233-low-voltage-landscape-lighting",
+      "title": "Local Low Voltage Landscape Lighting (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Low Voltage Landscape Lighting payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/",
+      "free_workbench_url": "https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Low Voltage Landscape Lighting text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_hydroseeding_tackifier_wood_fi",
       "product_slug": "232-hydroseeding-tackifier-wood-fi",
