@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 164,
+  "tools_count": 165,
   "tools": [
+    {
+      "name": "sanitize_hydroseeding_tackifier_wood_fi",
+      "product_slug": "232-hydroseeding-tackifier-wood-fi",
+      "title": "Local Hydroseeding Tackifier Wood Fi (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Hydroseeding Tackifier Wood Fi payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/",
+      "free_workbench_url": "https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Hydroseeding Tackifier Wood Fi text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_well_pump_submersible_puller",
       "product_slug": "231-well-pump-submersible-puller",
