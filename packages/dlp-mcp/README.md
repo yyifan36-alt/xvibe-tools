@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **163 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **164 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (163 Formats)
+## 🛡️ Supported Appliances (164 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -184,3 +184,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `228-industrial-sandblasting-abrasi` | **BlastPotROI Studio** | Industrial Blasting | [https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/](https://xvibelabs.com/tools/228-industrial-sandblasting-abrasi/) |
 | `229-acoustical-drop-ceiling-grid` | **ActGridROI Studio** | Acoustical Ceilings | [https://xvibelabs.com/tools/229-acoustical-drop-ceiling-grid/](https://xvibelabs.com/tools/229-acoustical-drop-ceiling-grid/) |
 | `230-chain-link-fence-galvanized` | **FencePostROI Studio** | Chain Link Fencing | [https://xvibelabs.com/tools/230-chain-link-fence-galvanized/](https://xvibelabs.com/tools/230-chain-link-fence-galvanized/) |
+| `231-well-pump-submersible-puller` | **WellHoistROI Studio** | Well Pump Service | [https://xvibelabs.com/tools/231-well-pump-submersible-puller/](https://xvibelabs.com/tools/231-well-pump-submersible-puller/) |
