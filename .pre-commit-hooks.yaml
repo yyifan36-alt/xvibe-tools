@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-236-snow-plowing-salt-brine
+  name: XVibe Local Snow Plowing Salt Brine
+  description: Zero-upload client-side sanitizer for Snow Plowing Salt Brine (https://xvibelabs.com/tools/236-snow-plowing-salt-brine/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=236-snow-plowing-salt-brine
+  language: system
+  types: [text]
 - id: xvibe-235-tile-grout-steam-extraction
   name: XVibe Local Tile Grout Steam Extraction
   description: Zero-upload client-side sanitizer for Tile Grout Steam Extraction (https://xvibelabs.com/tools/235-tile-grout-steam-extraction/)
