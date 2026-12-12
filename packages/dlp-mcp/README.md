@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **166 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **167 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (166 Formats)
+## 🛡️ Supported Appliances (167 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -187,3 +187,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `231-well-pump-submersible-puller` | **WellHoistROI Studio** | Well Pump Service | [https://xvibelabs.com/tools/231-well-pump-submersible-puller/](https://xvibelabs.com/tools/231-well-pump-submersible-puller/) |
 | `232-hydroseeding-tackifier-wood-fi` | **HydroMulchROI Studio** | Hydroseeding & Mulch | [https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/](https://xvibelabs.com/tools/232-hydroseeding-tackifier-wood-fi/) |
 | `233-low-voltage-landscape-lighting` | **BrassVoltROI Studio** | Landscape Lighting | [https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/](https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/) |
+| `234-paver-patio-polymeric-sand` | **PaverSealROI Studio** | Paver Sealing | [https://xvibelabs.com/tools/234-paver-patio-polymeric-sand/](https://xvibelabs.com/tools/234-paver-patio-polymeric-sand/) |
