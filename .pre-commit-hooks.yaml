@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-234-paver-patio-polymeric-sand
+  name: XVibe Local Paver Patio Polymeric Sand
+  description: Zero-upload client-side sanitizer for Paver Patio Polymeric Sand (https://xvibelabs.com/tools/234-paver-patio-polymeric-sand/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=234-paver-patio-polymeric-sand
+  language: system
+  types: [text]
 - id: xvibe-233-low-voltage-landscape-lighting
   name: XVibe Local Low Voltage Landscape Lighting
   description: Zero-upload client-side sanitizer for Low Voltage Landscape Lighting (https://xvibelabs.com/tools/233-low-voltage-landscape-lighting/)
