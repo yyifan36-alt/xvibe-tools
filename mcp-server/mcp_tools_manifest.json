@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 168,
+  "tools_count": 169,
   "tools": [
+    {
+      "name": "sanitize_snow_plowing_salt_brine",
+      "product_slug": "236-snow-plowing-salt-brine",
+      "title": "Local Snow Plowing Salt Brine (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Snow Plowing Salt Brine payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/236-snow-plowing-salt-brine/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/236-snow-plowing-salt-brine/",
+      "free_workbench_url": "https://xvibelabs.com/tools/236-snow-plowing-salt-brine/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/236-snow-plowing-salt-brine/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Snow Plowing Salt Brine text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_tile_grout_steam_extraction",
       "product_slug": "235-tile-grout-steam-extraction",
