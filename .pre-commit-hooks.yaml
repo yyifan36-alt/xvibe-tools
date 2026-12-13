@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-237-duct-cleaning-negative-air
+  name: XVibe Local Duct Cleaning Negative Air
+  description: Zero-upload client-side sanitizer for Duct Cleaning Negative Air (https://xvibelabs.com/tools/237-duct-cleaning-negative-air/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=237-duct-cleaning-negative-air
+  language: system
+  types: [text]
 - id: xvibe-236-snow-plowing-salt-brine
   name: XVibe Local Snow Plowing Salt Brine
   description: Zero-upload client-side sanitizer for Snow Plowing Salt Brine (https://xvibelabs.com/tools/236-snow-plowing-salt-brine/)
