@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **171 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **172 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (171 Formats)
+## 🛡️ Supported Appliances (172 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -192,3 +192,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `236-snow-plowing-salt-brine` | **BrinePlowROI Studio** | Snow & Salt Brine | [https://xvibelabs.com/tools/236-snow-plowing-salt-brine/](https://xvibelabs.com/tools/236-snow-plowing-salt-brine/) |
 | `237-duct-cleaning-negative-air` | **NegAirDuctROI Studio** | Negative Air Ducts | [https://xvibelabs.com/tools/237-duct-cleaning-negative-air/](https://xvibelabs.com/tools/237-duct-cleaning-negative-air/) |
 | `238-awning-canopy-fabric-recover` | **AwningYardROI Studio** | Awning & Canopy | [https://xvibelabs.com/tools/238-awning-canopy-fabric-recover/](https://xvibelabs.com/tools/238-awning-canopy-fabric-recover/) |
+| `239-tennis-pickleball-court-acryli` | **CourtCoatROI Studio** | Court Resurfacing | [https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/](https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/) |
