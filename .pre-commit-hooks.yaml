@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-238-awning-canopy-fabric-recover
+  name: XVibe Local Awning Canopy Fabric Recover
+  description: Zero-upload client-side sanitizer for Awning Canopy Fabric Recover (https://xvibelabs.com/tools/238-awning-canopy-fabric-recover/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=238-awning-canopy-fabric-recover
+  language: system
+  types: [text]
 - id: xvibe-237-duct-cleaning-negative-air
   name: XVibe Local Duct Cleaning Negative Air
   description: Zero-upload client-side sanitizer for Duct Cleaning Negative Air (https://xvibelabs.com/tools/237-duct-cleaning-negative-air/)
