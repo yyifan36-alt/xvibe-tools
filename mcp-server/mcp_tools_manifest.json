@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 171,
+  "tools_count": 172,
   "tools": [
+    {
+      "name": "sanitize_tennis_pickleball_court_acryli",
+      "product_slug": "239-tennis-pickleball-court-acryli",
+      "title": "Local Tennis Pickleball Court Acryli (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Tennis Pickleball Court Acryli payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/",
+      "free_workbench_url": "https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Tennis Pickleball Court Acryli text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_awning_canopy_fabric_recover",
       "product_slug": "238-awning-canopy-fabric-recover",
