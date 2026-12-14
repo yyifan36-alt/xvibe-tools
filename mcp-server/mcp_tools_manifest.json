@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 173,
+  "tools_count": 174,
   "tools": [
+    {
+      "name": "sanitize_seawall_bulkhead_vinyl_sheet",
+      "product_slug": "241-seawall-bulkhead-vinyl-sheet",
+      "title": "Local Seawall Bulkhead Vinyl Sheet (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Seawall Bulkhead Vinyl Sheet payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/",
+      "free_workbench_url": "https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Seawall Bulkhead Vinyl Sheet text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_restaurant_grease_trap_interce",
       "product_slug": "240-restaurant-grease-trap-interce",
