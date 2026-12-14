@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **174 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **175 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (174 Formats)
+## 🛡️ Supported Appliances (175 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -195,3 +195,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `239-tennis-pickleball-court-acryli` | **CourtCoatROI Studio** | Court Resurfacing | [https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/](https://xvibelabs.com/tools/239-tennis-pickleball-court-acryli/) |
 | `240-restaurant-grease-trap-interce` | **FogTrapROI Studio** | Grease Trap Pumping | [https://xvibelabs.com/tools/240-restaurant-grease-trap-interce/](https://xvibelabs.com/tools/240-restaurant-grease-trap-interce/) |
 | `241-seawall-bulkhead-vinyl-sheet` | **SeawallPileROI Studio** | Seawall Piling ROI | [https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/](https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/) |
+| `242-flat-roof-tpo-membrane` | **TpoWeldROI Studio** | TPO Flat Roof ROI | [https://xvibelabs.com/tools/242-flat-roof-tpo-membrane/](https://xvibelabs.com/tools/242-flat-roof-tpo-membrane/) |
