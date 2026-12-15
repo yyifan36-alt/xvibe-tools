@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 177,
+  "tools_count": 178,
   "tools": [
+    {
+      "name": "sanitize_industrial_overhead_bridge_cra",
+      "product_slug": "245-industrial-overhead-bridge-cra",
+      "title": "Local Industrial Overhead Bridge Cra (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Industrial Overhead Bridge Cra payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/",
+      "free_workbench_url": "https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Industrial Overhead Bridge Cra text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_loading_dock_leveler_hydraulic",
       "product_slug": "244-loading-dock-leveler-hydraulic",
