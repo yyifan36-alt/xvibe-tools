@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-244-loading-dock-leveler-hydraulic
+  name: XVibe Local Loading Dock Leveler Hydraulic
+  description: Zero-upload client-side sanitizer for Loading Dock Leveler Hydraulic (https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=244-loading-dock-leveler-hydraulic
+  language: system
+  types: [text]
 - id: xvibe-243-high-rise-window-cleaning
   name: XVibe Local High Rise Window Cleaning
   description: Zero-upload client-side sanitizer for High Rise Window Cleaning (https://xvibelabs.com/tools/243-high-rise-window-cleaning/)
