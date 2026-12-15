@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-245-industrial-overhead-bridge-cra
+  name: XVibe Local Industrial Overhead Bridge Cra
+  description: Zero-upload client-side sanitizer for Industrial Overhead Bridge Cra (https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=245-industrial-overhead-bridge-cra
+  language: system
+  types: [text]
 - id: xvibe-244-loading-dock-leveler-hydraulic
   name: XVibe Local Loading Dock Leveler Hydraulic
   description: Zero-upload client-side sanitizer for Loading Dock Leveler Hydraulic (https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/)
