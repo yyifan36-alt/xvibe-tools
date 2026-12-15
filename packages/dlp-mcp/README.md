@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **176 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **177 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (176 Formats)
+## 🛡️ Supported Appliances (177 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -197,3 +197,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `241-seawall-bulkhead-vinyl-sheet` | **SeawallPileROI Studio** | Seawall Piling ROI | [https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/](https://xvibelabs.com/tools/241-seawall-bulkhead-vinyl-sheet/) |
 | `242-flat-roof-tpo-membrane` | **TpoWeldROI Studio** | TPO Flat Roof ROI | [https://xvibelabs.com/tools/242-flat-roof-tpo-membrane/](https://xvibelabs.com/tools/242-flat-roof-tpo-membrane/) |
 | `243-high-rise-window-cleaning` | **RopeDropROI Studio** | High-Rise Glass ROI | [https://xvibelabs.com/tools/243-high-rise-window-cleaning/](https://xvibelabs.com/tools/243-high-rise-window-cleaning/) |
+| `244-loading-dock-leveler-hydraulic` | **DockLipROI Studio** | Dock Leveler ROI | [https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/](https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/) |
