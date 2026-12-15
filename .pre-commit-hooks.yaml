@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-243-high-rise-window-cleaning
+  name: XVibe Local High Rise Window Cleaning
+  description: Zero-upload client-side sanitizer for High Rise Window Cleaning (https://xvibelabs.com/tools/243-high-rise-window-cleaning/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=243-high-rise-window-cleaning
+  language: system
+  types: [text]
 - id: xvibe-242-flat-roof-tpo-membrane
   name: XVibe Local Flat Roof Tpo Membrane
   description: Zero-upload client-side sanitizer for Flat Roof Tpo Membrane (https://xvibelabs.com/tools/242-flat-roof-tpo-membrane/)
