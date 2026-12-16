@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 178,
+  "tools_count": 173,
   "tools": [
+    {
+      "name": "sanitize_commercial_carpet_encapsulatio",
+      "product_slug": "246-commercial-carpet-encapsulatio",
+      "title": "Local Commercial Carpet Encapsulatio (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Commercial Carpet Encapsulatio payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/",
+      "free_workbench_url": "https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Commercial Carpet Encapsulatio text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_industrial_overhead_bridge_cra",
       "product_slug": "245-industrial-overhead-bridge-cra",
@@ -4466,162 +4492,6 @@
           "payload": {
             "type": "string",
             "description": "Raw Sepa Iso20022 Xml Sanitizer text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_graphql_schema_inspector",
-      "product_slug": "073-graphql-schema-inspector",
-      "title": "Local Graphql Schema Inspector (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Graphql Schema Inspector payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/073-graphql-schema-inspector/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/073-graphql-schema-inspector/",
-      "free_workbench_url": "https://xvibelabs.com/tools/073-graphql-schema-inspector/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/073-graphql-schema-inspector/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Graphql Schema Inspector text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_har_log_network_token_redactor",
-      "product_slug": "072-har-log-network-token-redactor",
-      "title": "Local Har Log Network Token Redactor (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Har Log Network Token Redactor payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/072-har-log-network-token-redactor/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/072-har-log-network-token-redactor/",
-      "free_workbench_url": "https://xvibelabs.com/tools/072-har-log-network-token-redactor/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/072-har-log-network-token-redactor/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Har Log Network Token Redactor text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_stripe_webhook_payload_scrubber",
-      "product_slug": "071-stripe-webhook-payload-scrubber",
-      "title": "Local Stripe Webhook Payload Scrubber (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Stripe Webhook Payload Scrubber payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/071-stripe-webhook-payload-scrubber/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/071-stripe-webhook-payload-scrubber/",
-      "free_workbench_url": "https://xvibelabs.com/tools/071-stripe-webhook-payload-scrubber/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/071-stripe-webhook-payload-scrubber/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Stripe Webhook Payload Scrubber text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_postman_collection_token_redactor",
-      "product_slug": "070-postman-collection-token-redactor",
-      "title": "Local Postman Collection Token Redactor (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Postman Collection Token Redactor payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/070-postman-collection-token-redactor/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/070-postman-collection-token-redactor/",
-      "free_workbench_url": "https://xvibelabs.com/tools/070-postman-collection-token-redactor/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/070-postman-collection-token-redactor/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Postman Collection Token Redactor text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_opentelemetry_trace_redactor",
-      "product_slug": "069-opentelemetry-trace-redactor",
-      "title": "Local Opentelemetry Trace Redactor (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Opentelemetry Trace Redactor payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/069-opentelemetry-trace-redactor/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/069-opentelemetry-trace-redactor/",
-      "free_workbench_url": "https://xvibelabs.com/tools/069-opentelemetry-trace-redactor/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/069-opentelemetry-trace-redactor/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Opentelemetry Trace Redactor text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_kubeconfig_secret_redactor",
-      "product_slug": "068-kubeconfig-secret-redactor",
-      "title": "Local Kubeconfig Secret Redactor (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Kubeconfig Secret Redactor payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/068-kubeconfig-secret-redactor/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/068-kubeconfig-secret-redactor/",
-      "free_workbench_url": "https://xvibelabs.com/tools/068-kubeconfig-secret-redactor/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/068-kubeconfig-secret-redactor/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Kubeconfig Secret Redactor text to sanitize locally"
           },
           "intensity": {
             "type": "integer",
