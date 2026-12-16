@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-246-commercial-carpet-encapsulatio
+  name: XVibe Local Commercial Carpet Encapsulatio
+  description: Zero-upload client-side sanitizer for Commercial Carpet Encapsulatio (https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=246-commercial-carpet-encapsulatio
+  language: system
+  types: [text]
 - id: xvibe-245-industrial-overhead-bridge-cra
   name: XVibe Local Industrial Overhead Bridge Cra
   description: Zero-upload client-side sanitizer for Industrial Overhead Bridge Cra (https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/)
@@ -1036,41 +1042,5 @@
   name: XVibe Local Sepa Iso20022 Xml Sanitizer
   description: Zero-upload client-side sanitizer for Sepa Iso20022 Xml Sanitizer (https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/)
   entry: npx --yes @xvibelabs/xvibe-scrub --tool=074-sepa-iso20022-xml-sanitizer
-  language: system
-  types: [text]
-- id: xvibe-073-graphql-schema-inspector
-  name: XVibe Local Graphql Schema Inspector
-  description: Zero-upload client-side sanitizer for Graphql Schema Inspector (https://xvibelabs.com/tools/073-graphql-schema-inspector/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=073-graphql-schema-inspector
-  language: system
-  types: [text]
-- id: xvibe-072-har-log-network-token-redactor
-  name: XVibe Local Har Log Network Token Redactor
-  description: Zero-upload client-side sanitizer for Har Log Network Token Redactor (https://xvibelabs.com/tools/072-har-log-network-token-redactor/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=072-har-log-network-token-redactor
-  language: system
-  types: [text]
-- id: xvibe-071-stripe-webhook-payload-scrubber
-  name: XVibe Local Stripe Webhook Payload Scrubber
-  description: Zero-upload client-side sanitizer for Stripe Webhook Payload Scrubber (https://xvibelabs.com/tools/071-stripe-webhook-payload-scrubber/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=071-stripe-webhook-payload-scrubber
-  language: system
-  types: [text]
-- id: xvibe-070-postman-collection-token-redactor
-  name: XVibe Local Postman Collection Token Redactor
-  description: Zero-upload client-side sanitizer for Postman Collection Token Redactor (https://xvibelabs.com/tools/070-postman-collection-token-redactor/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=070-postman-collection-token-redactor
-  language: system
-  types: [text]
-- id: xvibe-069-opentelemetry-trace-redactor
-  name: XVibe Local Opentelemetry Trace Redactor
-  description: Zero-upload client-side sanitizer for Opentelemetry Trace Redactor (https://xvibelabs.com/tools/069-opentelemetry-trace-redactor/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=069-opentelemetry-trace-redactor
-  language: system
-  types: [text]
-- id: xvibe-068-kubeconfig-secret-redactor
-  name: XVibe Local Kubeconfig Secret Redactor
-  description: Zero-upload client-side sanitizer for Kubeconfig Secret Redactor (https://xvibelabs.com/tools/068-kubeconfig-secret-redactor/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=068-kubeconfig-secret-redactor
   language: system
   types: [text]
