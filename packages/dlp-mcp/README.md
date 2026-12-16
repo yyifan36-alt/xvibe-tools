@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **179 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **180 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (179 Formats)
+## 🛡️ Supported Appliances (180 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -200,3 +200,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `244-loading-dock-leveler-hydraulic` | **DockLipROI Studio** | Dock Leveler ROI | [https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/](https://xvibelabs.com/tools/244-loading-dock-leveler-hydraulic/) |
 | `245-industrial-overhead-bridge-cra` | **HoistLoadROI Studio** | Bridge Crane ROI | [https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/](https://xvibelabs.com/tools/245-industrial-overhead-bridge-cra/) |
 | `246-commercial-carpet-encapsulatio` | **CimexEncapROI Studio** | Carpet Encap ROI | [https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/](https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/) |
+| `247-mobile-forklift-propane-batter` | **ForkliftPmROI Studio** | Forklift PM ROI | [https://xvibelabs.com/tools/247-mobile-forklift-propane-batter/](https://xvibelabs.com/tools/247-mobile-forklift-propane-batter/) |
