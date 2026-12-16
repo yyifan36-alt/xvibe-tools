@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-247-mobile-forklift-propane-batter
+  name: XVibe Local Mobile Forklift Propane Batter
+  description: Zero-upload client-side sanitizer for Mobile Forklift Propane Batter (https://xvibelabs.com/tools/247-mobile-forklift-propane-batter/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=247-mobile-forklift-propane-batter
+  language: system
+  types: [text]
 - id: xvibe-246-commercial-carpet-encapsulatio
   name: XVibe Local Commercial Carpet Encapsulatio
   description: Zero-upload client-side sanitizer for Commercial Carpet Encapsulatio (https://xvibelabs.com/tools/246-commercial-carpet-encapsulatio/)
