@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-249-rodent-bait-station-pest
+  name: XVibe Local Rodent Bait Station Pest
+  description: Zero-upload client-side sanitizer for Rodent Bait Station Pest (https://xvibelabs.com/tools/249-rodent-bait-station-pest/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=249-rodent-bait-station-pest
+  language: system
+  types: [text]
 - id: xvibe-248-bowling-alley-lane-oiling
   name: XVibe Local Bowling Alley Lane Oiling
   description: Zero-upload client-side sanitizer for Bowling Alley Lane Oiling (https://xvibelabs.com/tools/248-bowling-alley-lane-oiling/)
@@ -1036,23 +1042,5 @@
   name: XVibe Local Nacha Ach Batch File Routing Account Number Scrubber Client Side
   description: Zero-upload client-side sanitizer for Nacha Ach Batch File Routing Account Number Scrubber Client Side (https://xvibelabs.com/tools/077-nacha-ach-batch-file-routing-account-number-scrubber-client-side/)
   entry: npx --yes @xvibelabs/xvibe-scrub --tool=077-nacha-ach-batch-file-routing-account-number-scrubber-client-side
-  language: system
-  types: [text]
-- id: xvibe-076-prometheus-metrics-label-redactor
-  name: XVibe Local Prometheus Metrics Label Redactor
-  description: Zero-upload client-side sanitizer for Prometheus Metrics Label Redactor (https://xvibelabs.com/tools/076-prometheus-metrics-label-redactor/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=076-prometheus-metrics-label-redactor
-  language: system
-  types: [text]
-- id: xvibe-075-kafka-event-payload-scrubber
-  name: XVibe Local Kafka Event Payload Scrubber
-  description: Zero-upload client-side sanitizer for Kafka Event Payload Scrubber (https://xvibelabs.com/tools/075-kafka-event-payload-scrubber/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=075-kafka-event-payload-scrubber
-  language: system
-  types: [text]
-- id: xvibe-074-sepa-iso20022-xml-sanitizer
-  name: XVibe Local Sepa Iso20022 Xml Sanitizer
-  description: Zero-upload client-side sanitizer for Sepa Iso20022 Xml Sanitizer (https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=074-sepa-iso20022-xml-sanitizer
   language: system
   types: [text]
