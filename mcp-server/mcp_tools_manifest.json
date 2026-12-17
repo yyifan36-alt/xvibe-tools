@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 174,
+  "tools_count": 175,
   "tools": [
+    {
+      "name": "sanitize_aquarium_saltwater_reef_coral",
+      "product_slug": "251-aquarium-saltwater-reef-coral",
+      "title": "Local Aquarium Saltwater Reef Coral (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Aquarium Saltwater Reef Coral payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/",
+      "free_workbench_url": "https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Aquarium Saltwater Reef Coral text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_piano_tuning_grand_upright",
       "product_slug": "250-piano-tuning-grand-upright",
