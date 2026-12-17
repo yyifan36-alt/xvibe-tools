@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-251-aquarium-saltwater-reef-coral
+  name: XVibe Local Aquarium Saltwater Reef Coral
+  description: Zero-upload client-side sanitizer for Aquarium Saltwater Reef Coral (https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=251-aquarium-saltwater-reef-coral
+  language: system
+  types: [text]
 - id: xvibe-250-piano-tuning-grand-upright
   name: XVibe Local Piano Tuning Grand Upright
   description: Zero-upload client-side sanitizer for Piano Tuning Grand Upright (https://xvibelabs.com/tools/250-piano-tuning-grand-upright/)
