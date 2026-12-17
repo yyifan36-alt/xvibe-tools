@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 175,
+  "tools_count": 173,
   "tools": [
+    {
+      "name": "sanitize_rodent_bait_station_pest",
+      "product_slug": "249-rodent-bait-station-pest",
+      "title": "Local Rodent Bait Station Pest (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Rodent Bait Station Pest payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/249-rodent-bait-station-pest/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/249-rodent-bait-station-pest/",
+      "free_workbench_url": "https://xvibelabs.com/tools/249-rodent-bait-station-pest/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/249-rodent-bait-station-pest/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Rodent Bait Station Pest text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_bowling_alley_lane_oiling",
       "product_slug": "248-bowling-alley-lane-oiling",
@@ -4466,84 +4492,6 @@
           "payload": {
             "type": "string",
             "description": "Raw Nacha Ach Batch File Routing Account Number Scrubber Client Side text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_prometheus_metrics_label_redactor",
-      "product_slug": "076-prometheus-metrics-label-redactor",
-      "title": "Local Prometheus Metrics Label Redactor (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Prometheus Metrics Label Redactor payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/076-prometheus-metrics-label-redactor/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/076-prometheus-metrics-label-redactor/",
-      "free_workbench_url": "https://xvibelabs.com/tools/076-prometheus-metrics-label-redactor/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/076-prometheus-metrics-label-redactor/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Prometheus Metrics Label Redactor text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_kafka_event_payload_scrubber",
-      "product_slug": "075-kafka-event-payload-scrubber",
-      "title": "Local Kafka Event Payload Scrubber (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Kafka Event Payload Scrubber payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/075-kafka-event-payload-scrubber/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/075-kafka-event-payload-scrubber/",
-      "free_workbench_url": "https://xvibelabs.com/tools/075-kafka-event-payload-scrubber/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/075-kafka-event-payload-scrubber/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Kafka Event Payload Scrubber text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_sepa_iso20022_xml_sanitizer",
-      "product_slug": "074-sepa-iso20022-xml-sanitizer",
-      "title": "Local Sepa Iso20022 Xml Sanitizer (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Sepa Iso20022 Xml Sanitizer payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/",
-      "free_workbench_url": "https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/074-sepa-iso20022-xml-sanitizer/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Sepa Iso20022 Xml Sanitizer text to sanitize locally"
           },
           "intensity": {
             "type": "integer",
