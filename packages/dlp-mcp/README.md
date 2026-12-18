@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **186 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **187 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (186 Formats)
+## 🛡️ Supported Appliances (187 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -207,3 +207,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `251-aquarium-saltwater-reef-coral` | **ReefRouteROI Studio** | Reef Route ROI | [https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/](https://xvibelabs.com/tools/251-aquarium-saltwater-reef-coral/) |
 | `252-golf-course-turf-irrigation` | **TurfRotorROI Studio** | Golf Turf ROI | [https://xvibelabs.com/tools/252-golf-course-turf-irrigation/](https://xvibelabs.com/tools/252-golf-course-turf-irrigation/) |
 | `253-dryer-vent-cleaning-pricing` | **LintFlowROI Studio** | Dryer Vent ROI | [https://xvibelabs.com/tools/253-dryer-vent-cleaning-pricing/](https://xvibelabs.com/tools/253-dryer-vent-cleaning-pricing/) |
+| `254-commercial-espresso-machine-pm` | **GroupheadROI Studio** | Espresso PM ROI | [https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/](https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/) |
