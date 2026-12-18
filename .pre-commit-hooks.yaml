@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-254-commercial-espresso-machine-pm
+  name: XVibe Local Commercial Espresso Machine Pm
+  description: Zero-upload client-side sanitizer for Commercial Espresso Machine Pm (https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=254-commercial-espresso-machine-pm
+  language: system
+  types: [text]
 - id: xvibe-253-dryer-vent-cleaning-pricing
   name: XVibe Local Dryer Vent Cleaning Pricing
   description: Zero-upload client-side sanitizer for Dryer Vent Cleaning Pricing (https://xvibelabs.com/tools/253-dryer-vent-cleaning-pricing/)
