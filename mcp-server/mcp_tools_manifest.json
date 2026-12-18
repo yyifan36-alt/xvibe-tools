@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 174,
+  "tools_count": 175,
   "tools": [
+    {
+      "name": "sanitize_commercial_espresso_machine_pm",
+      "product_slug": "254-commercial-espresso-machine-pm",
+      "title": "Local Commercial Espresso Machine Pm (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Commercial Espresso Machine Pm payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/",
+      "free_workbench_url": "https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Commercial Espresso Machine Pm text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_dryer_vent_cleaning_pricing",
       "product_slug": "253-dryer-vent-cleaning-pricing",
