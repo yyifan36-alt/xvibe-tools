@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-257-hull-cleaning-diver-pricing
+  name: XVibe Local Hull Cleaning Diver Pricing
+  description: Zero-upload client-side sanitizer for Hull Cleaning Diver Pricing (https://xvibelabs.com/tools/257-hull-cleaning-diver-pricing/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=257-hull-cleaning-diver-pricing
+  language: system
+  types: [text]
 - id: xvibe-256-bakery-deck-oven-steam
   name: XVibe Local Bakery Deck Oven Steam
   description: Zero-upload client-side sanitizer for Bakery Deck Oven Steam (https://xvibelabs.com/tools/256-bakery-deck-oven-steam/)
