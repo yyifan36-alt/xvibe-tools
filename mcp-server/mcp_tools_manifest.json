@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 173,
+  "tools_count": 174,
   "tools": [
+    {
+      "name": "sanitize_bakery_deck_oven_steam",
+      "product_slug": "256-bakery-deck-oven-steam",
+      "title": "Local Bakery Deck Oven Steam (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Bakery Deck Oven Steam payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/256-bakery-deck-oven-steam/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/256-bakery-deck-oven-steam/",
+      "free_workbench_url": "https://xvibelabs.com/tools/256-bakery-deck-oven-steam/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/256-bakery-deck-oven-steam/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Bakery Deck Oven Steam text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_compressed_air_leak_audit",
       "product_slug": "255-compressed-air-leak-audit",
