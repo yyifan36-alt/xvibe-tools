@@ -4,8 +4,34 @@
   "description": "Unified 100% Local Zero-Upload Pre-LLM & Ticket Security Sanitizer MCP Server covering 19+ DevOps, Cloud IaC, Database, and FinTech formats.",
   "homepage": "https://xvibelabs.com/",
   "repository": "https://github.com/yyifan36-alt/xvibe-tools",
-  "tools_count": 175,
+  "tools_count": 173,
   "tools": [
+    {
+      "name": "sanitize_compressed_air_leak_audit",
+      "product_slug": "255-compressed-air-leak-audit",
+      "title": "Local Compressed Air Leak Audit (Zero Cloud Upload)",
+      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Compressed Air Leak Audit payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/255-compressed-air-leak-audit/",
+      "canonical_studio_url": "https://xvibelabs.com/tools/255-compressed-air-leak-audit/",
+      "free_workbench_url": "https://xvibelabs.com/tools/255-compressed-air-leak-audit/free-tool/",
+      "llms_spec_url": "https://xvibelabs.com/tools/255-compressed-air-leak-audit/llms.txt",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payload": {
+            "type": "string",
+            "description": "Raw Compressed Air Leak Audit text to sanitize locally"
+          },
+          "intensity": {
+            "type": "integer",
+            "default": 70,
+            "description": "Sanitization strictness (1-100)"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
+    },
     {
       "name": "sanitize_commercial_espresso_machine_pm",
       "product_slug": "254-commercial-espresso-machine-pm",
@@ -4466,84 +4492,6 @@
           "payload": {
             "type": "string",
             "description": "Raw Wireguard Wg0 Conf text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_pgdump_sql_copy",
-      "product_slug": "082-pgdump-sql-copy",
-      "title": "Local Pgdump Sql Copy (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Pgdump Sql Copy payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/082-pgdump-sql-copy/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/082-pgdump-sql-copy/",
-      "free_workbench_url": "https://xvibelabs.com/tools/082-pgdump-sql-copy/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/082-pgdump-sql-copy/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Pgdump Sql Copy text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_ansible_playbook_vault_vars_yaml_ssh_private_key_password_redactor_local_ram_client_side",
-      "product_slug": "081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side",
-      "title": "Local Ansible Playbook Vault Vars Yaml Ssh Private Key Password Redactor Local Ram Client Side (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Ansible Playbook Vault Vars Yaml Ssh Private Key Password Redactor Local Ram Client Side payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side/",
-      "free_workbench_url": "https://xvibelabs.com/tools/081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Ansible Playbook Vault Vars Yaml Ssh Private Key Password Redactor Local Ram Client Side text to sanitize locally"
-          },
-          "intensity": {
-            "type": "integer",
-            "default": 70,
-            "description": "Sanitization strictness (1-100)"
-          }
-        },
-        "required": [
-          "payload"
-        ]
-      }
-    },
-    {
-      "name": "sanitize_docker_compose_yaml",
-      "product_slug": "080-docker-compose-yaml",
-      "title": "Local Docker Compose Yaml (Zero Cloud Upload)",
-      "description": "Sanitizes and redacts sensitive tokens, keys, and PII from Docker Compose Yaml payloads 100% locally before pasting into ChatGPT, Claude, Cursor, or Jira tickets. Web Studio: https://xvibelabs.com/tools/080-docker-compose-yaml/",
-      "canonical_studio_url": "https://xvibelabs.com/tools/080-docker-compose-yaml/",
-      "free_workbench_url": "https://xvibelabs.com/tools/080-docker-compose-yaml/free-tool/",
-      "llms_spec_url": "https://xvibelabs.com/tools/080-docker-compose-yaml/llms.txt",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "payload": {
-            "type": "string",
-            "description": "Raw Docker Compose Yaml text to sanitize locally"
           },
           "intensity": {
             "type": "integer",
