@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-255-compressed-air-leak-audit
+  name: XVibe Local Compressed Air Leak Audit
+  description: Zero-upload client-side sanitizer for Compressed Air Leak Audit (https://xvibelabs.com/tools/255-compressed-air-leak-audit/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=255-compressed-air-leak-audit
+  language: system
+  types: [text]
 - id: xvibe-254-commercial-espresso-machine-pm
   name: XVibe Local Commercial Espresso Machine Pm
   description: Zero-upload client-side sanitizer for Commercial Espresso Machine Pm (https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/)
@@ -1036,23 +1042,5 @@
   name: XVibe Local Wireguard Wg0 Conf
   description: Zero-upload client-side sanitizer for Wireguard Wg0 Conf (https://xvibelabs.com/tools/083-wireguard-wg0-conf/)
   entry: npx --yes @xvibelabs/xvibe-scrub --tool=083-wireguard-wg0-conf
-  language: system
-  types: [text]
-- id: xvibe-082-pgdump-sql-copy
-  name: XVibe Local Pgdump Sql Copy
-  description: Zero-upload client-side sanitizer for Pgdump Sql Copy (https://xvibelabs.com/tools/082-pgdump-sql-copy/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=082-pgdump-sql-copy
-  language: system
-  types: [text]
-- id: xvibe-081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side
-  name: XVibe Local Ansible Playbook Vault Vars Yaml Ssh Private Key Password Redactor Local Ram Client Side
-  description: Zero-upload client-side sanitizer for Ansible Playbook Vault Vars Yaml Ssh Private Key Password Redactor Local Ram Client Side (https://xvibelabs.com/tools/081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=081-ansible-playbook-vault-vars-yaml-ssh-private-key-password-redactor-local-ram-client-side
-  language: system
-  types: [text]
-- id: xvibe-080-docker-compose-yaml
-  name: XVibe Local Docker Compose Yaml
-  description: Zero-upload client-side sanitizer for Docker Compose Yaml (https://xvibelabs.com/tools/080-docker-compose-yaml/)
-  entry: npx --yes @xvibelabs/xvibe-scrub --tool=080-docker-compose-yaml
   language: system
   types: [text]
