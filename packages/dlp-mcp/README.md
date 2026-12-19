@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.yyifan36-alt/dlp-mcp -->
 
-**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **189 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
+**Zero-Dependency Local `stdio` MCP Server & Unix CLI** supporting **190 infrastructure, database, financial, and security formats** in local RAM (`0 Bytes Uploaded`).
 
 ## ⚡ 1-Command Setup for Claude Code & Cursor
 
@@ -17,7 +17,7 @@ npx -y @xvibe/dlp-mcp --init
 cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-secret > safe.conf
 ```
 
-## 🛡️ Supported Appliances (189 Formats)
+## 🛡️ Supported Appliances (190 Formats)
 
 | Slug | Appliance Name | Primary Domain | Web Sandbox & $19 PRO License |
 | :--- | :--- | :--- | :--- |
@@ -210,3 +210,4 @@ cat production.conf | npx -y @xvibe/dlp-mcp --pipe --slug=085-systemd-unit-env-s
 | `254-commercial-espresso-machine-pm` | **GroupheadROI Studio** | Espresso PM ROI | [https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/](https://xvibelabs.com/tools/254-commercial-espresso-machine-pm/) |
 | `255-compressed-air-leak-audit` | **CfmLeakROI Studio** | Air Leak Audit ROI | [https://xvibelabs.com/tools/255-compressed-air-leak-audit/](https://xvibelabs.com/tools/255-compressed-air-leak-audit/) |
 | `256-bakery-deck-oven-steam` | **HearthSteamROI Studio** | Deck Oven PM ROI | [https://xvibelabs.com/tools/256-bakery-deck-oven-steam/](https://xvibelabs.com/tools/256-bakery-deck-oven-steam/) |
+| `257-hull-cleaning-diver-pricing` | **HullDiveROI Studio** | Hull Diver ROI | [https://xvibelabs.com/tools/257-hull-cleaning-diver-pricing/](https://xvibelabs.com/tools/257-hull-cleaning-diver-pricing/) |
