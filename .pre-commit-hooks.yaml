@@ -6,6 +6,12 @@
   entry: npx --yes @xvibelabs/xvibe-scrub --check
   language: system
   types: [text]
+- id: xvibe-256-bakery-deck-oven-steam
+  name: XVibe Local Bakery Deck Oven Steam
+  description: Zero-upload client-side sanitizer for Bakery Deck Oven Steam (https://xvibelabs.com/tools/256-bakery-deck-oven-steam/)
+  entry: npx --yes @xvibelabs/xvibe-scrub --tool=256-bakery-deck-oven-steam
+  language: system
+  types: [text]
 - id: xvibe-255-compressed-air-leak-audit
   name: XVibe Local Compressed Air Leak Audit
   description: Zero-upload client-side sanitizer for Compressed Air Leak Audit (https://xvibelabs.com/tools/255-compressed-air-leak-audit/)
